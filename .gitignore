@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 node_modules/
 .next/
 out/
@@ -14,3 +15,12 @@ __pycache__/
 coverage/
 .coverage
 *.log
+=======
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+.next/
+backend/data/
+>>>>>>> parent of a6c499f4 (Revert "Initial commit")
