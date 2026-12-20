@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+dist/
+.venv/
+venv/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.sqlite3
+*.sqlite
+coverage/
+.coverage
+*.log
